@@ -7,6 +7,6 @@ Here are some of the most common Python libraries. They are open source, widely 
 [scikit-learn](http://scikit-learn.org/stable/index.html) - Machine Learning algorithms.  
 [matplotlib](https://matplotlib.org/) - Low level plotting library.  
 [seaborn](https://seaborn.pydata.org/) - High level statistical plotting library.  
-(bokeh)[https://bokeh.pydata.org/en/latest/) - Interactive plots that are converted to JavaScript.  
+[bokeh](https://bokeh.pydata.org/en/latest/) - Interactive plots that are converted to JavaScript.  
 [TensorFlow](https://www.tensorflow.org/) - General computation library, often used for creating Neural Networks.  
 [Keras](https://keras.io/) - Higher level API for TensorFlow (makes TensorFlow easier to use).  
