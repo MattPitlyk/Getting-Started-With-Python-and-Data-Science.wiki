@@ -19,12 +19,6 @@ Getting started in Data Science involves learning skills in multiple areas at on
   
 NumFocus   
 [Common Python package](Common-Python-packages)
-pandas - data manipulation for tabular data (think a super Excel)  
-numpy - speed and memory optimized arrays for numerical computing. Underlying library for many other scientific libraries   
-scipy - Collection of math and scientific functions  
-statsmodel - statistical functions  
-sci-kit learn - Machine Learning  
-TensorFlow - General computation library, often used for creating Neural Networks  
-Keras - Higher level API for TensorFlow (makes TensorFlow easier to use)  
+
 Kaggle  
 
