@@ -1,1 +1,9 @@
-d
+Here are some of the most common Python libraries. They are open source, widely used, and well supported libraries.  
+
+[pandas](https://pandas.pydata.org/) - Data manipulation for tabular data (think a super Excel)  
+[numpy](http://www.numpy.org/) - Speed and memory optimized arrays for numerical computing. Underlying library for many other scientific libraries.   
+[scipy](https://www.scipy.org/scipylib/index.html) - Collection of math and scientific functions  
+statsmodel - Statistical functions  
+sci-kit learn - Machine Learning  
+TensorFlow - General computation library, often used for creating Neural Networks  
+Keras - Higher level API for TensorFlow (makes TensorFlow easier to use)  
