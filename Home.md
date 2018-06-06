@@ -17,6 +17,8 @@ Getting started in Data Science involves learning skills in multiple areas at on
 ### Setting up your Python environment  
 [Anaconda](https://www.anaconda.com/download) - A great way to get most of the scientific computing libraries you will need is to install the Anaconda Python distribution from Continuum Analytics. This free distribution comes with 100s of the most commonly used Python libraries that you will come across while learning Data Science.  
   
+Docker images  
+
 NumFocus   
 [Common Python package](Common-Python-packages)
 
