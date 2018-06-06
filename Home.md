@@ -3,7 +3,7 @@ Welcome to the Getting-Started-With-Python-and-Data-Science wiki!
 Intro to Python 
   
 Getting started in Data Science   
-Anaconda  
+[Anaconda](https://www.anaconda.com/download)  
 NumFocus   
 pandas - data manipulation for tabular data (think a super Excel)  
 numpy - speed and memory optimized arrays for numerical computing. Underlying library for many other scientific libraries   
