@@ -5,6 +5,7 @@ Intro to Python
 Getting started in Data Science   
 [Anaconda](https://www.anaconda.com/download)  
 NumFocus   
+[Common Python package](Common-Python-packages)
 pandas - data manipulation for tabular data (think a super Excel)  
 numpy - speed and memory optimized arrays for numerical computing. Underlying library for many other scientific libraries   
 scipy - Collection of math and scientific functions  
