@@ -1,7 +1,7 @@
 Welcome to the Getting-Started-With-Python-and-Data-Science wiki!  
   
 ## Python  
-[Intro to Python](Intro-to-Python)
+[Intro to Python (WIP)](Intro-to-Python)
   
   
 ## Getting started in Data Science   
