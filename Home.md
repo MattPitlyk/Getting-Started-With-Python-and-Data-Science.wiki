@@ -13,6 +13,11 @@ Data Science involves skills in many areas:
 * Data manipulation
 * Data modeling
 * Interpreting and communicating results  
+  
+### Quick Start Guide
+1. Install Anaconda
+2. Start Jupyter notebook
+3. Download data for [Titanic Dataset on Kaggle](https://www.kaggle.com/c/titanic)  
 
 ### Setting up your Python environment  
 [Anaconda](https://www.anaconda.com/download) - A great way to get most of the scientific computing libraries you will need is to install the Anaconda Python distribution from Continuum Analytics. This free distribution comes with 100s of the most commonly used Python libraries that you will come across while learning Data Science.  
